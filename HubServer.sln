@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.9.34701.34
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "HubServer", "HubServer.csproj", "{136315DF-7362-494E-AFC7-8332665D54CD}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Blazor Chat App", "..\Blazor Chat App\Blazor Chat App\Blazor Chat App.csproj", "{40BE0F91-E762-49BC-988D-D8465C6EC61E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Blazor Chat App.Client", "..\Blazor Chat App\Blazor Chat App.Client\Blazor Chat App.Client.csproj", "{6B573DBA-2B85-4503-85DB-65A444B4C3EB}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{136315DF-7362-494E-AFC7-8332665D54CD}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{136315DF-7362-494E-AFC7-8332665D54CD}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{136315DF-7362-494E-AFC7-8332665D54CD}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{136315DF-7362-494E-AFC7-8332665D54CD}.Release|Any CPU.Build.0 = Release|Any CPU
+		{40BE0F91-E762-49BC-988D-D8465C6EC61E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{40BE0F91-E762-49BC-988D-D8465C6EC61E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{40BE0F91-E762-49BC-988D-D8465C6EC61E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{40BE0F91-E762-49BC-988D-D8465C6EC61E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6B573DBA-2B85-4503-85DB-65A444B4C3EB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6B573DBA-2B85-4503-85DB-65A444B4C3EB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6B573DBA-2B85-4503-85DB-65A444B4C3EB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6B573DBA-2B85-4503-85DB-65A444B4C3EB}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {3ABA2615-2B27-40F9-B671-DA3B0778CC7D}
+	EndGlobalSection
+EndGlobal
